@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #0B0D12;
+  --color-surface: #12151D;
+  --color-accent: #8B5CF6;
+  --color-secondary: #3B82F6;
+  --color-main: #F8FAFC;
+  --color-muted: #94A3B8;
+
+  --font-sans: "Inter", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #0B0D12;
+  color: #F8FAFC;
+  font-family: "Inter", sans-serif;
+}

@@ -227,3 +227,23 @@
   box-shadow: 0 8px 30px rgba(139, 92, 246, 0.12);
   transform: translateY(-4px);
 }
+/* Animated gradient text */
+.gradient-text {
+  background: linear-gradient(
+    90deg,
+    #8B5CF6,
+    #3B82F6,
+    #8B5CF6
+  );
+  background-size: 200% auto;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientMove 4s linear infinite;
+}
+
+@keyframes gradientMove {
+  to {
+    background-position: 200% center;
+  }
+}
